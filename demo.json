@@ -1,0 +1,18 @@
+[
+
+    {
+        "name":"Apple",
+        
+        "price":"200"    
+    },
+    
+    {
+        "name":"mango",
+        "price":"100"    
+    },
+    
+    {
+        "name":"banana",
+        "price":"50"    
+    }
+]
